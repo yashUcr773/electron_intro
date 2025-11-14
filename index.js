@@ -9,6 +9,7 @@ function createWindow() {
   mainWindow = new BrowserWindow({
     width: 1000,
     height: 800,
+    webPreferences: { nodeIntegration: true, contextIsolation: false },
   });
 
   mainWindow.loadFile('index.html');
@@ -27,3 +28,5 @@ app.on('ready', () => {
   console.log('App is ready');
   createWindow();
 });
+
+console.log(process);
