@@ -1,5 +1,6 @@
 {
   "name": "bookmarker",
+  "author": "yashaggarwal",
   "version": "1.0.0",
   "description": "Learn about the Electron app by creating a bookmarker project",
   "main": "main/index.js",
@@ -14,7 +15,6 @@
     "url": "git+https://github.com/yashUcr773/electron_intro.git"
   },
   "keywords": [],
-  "author": "",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/yashUcr773/electron_intro/issues"
@@ -24,19 +24,5 @@
     "electron": "^39.1.2",
     "electron-builder": "^26.0.12",
     "nodemon": "^3.1.11"
-  },
-  "build": {
-    "appId": "com.yashaggarwal.bookmarker",
-    "win": {
-      "target": "nsis"
-    },
-    "mac": {
-      "target": "dmg"
-    },
-    "linux": {
-      "target": [
-        "AppImage"
-      ]
-    }
   }
 }
