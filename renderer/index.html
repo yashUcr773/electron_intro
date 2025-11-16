@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <!-- !! IMPORTANT !! -->
+  <!-- Content-Security-Policy no longer required. Will show warning in devtools. Can be ignored -->
+  <!-- <meta http-equiv="Content-Security-Policy" content="script-src 'self' 'unsafe-inline'"> -->
+  <title>Bookmarker</title>
+  <link rel="stylesheet" href="./styles.css">
+
+</head>
+
+<body>
+
+  <header>
+    <button id="header-show-modal">+</button>
+    <input id="header-search" type="text" placeholder="search">
+  </header>
+
+  <main>
+    <p id="main-no-items">No items</p>
+    <div id="main-items">
+    </div>
+  </main>
+
+  <div class="modal">
+    <input type="text" id="modal-url">
+    <button id="modal-add">Add</button>
+    <button id="modal-cancel">Cancel</button>
+  </div>
+
+  <script src="./scripts.js" type="module"></script>
+</body>
+
+</html>

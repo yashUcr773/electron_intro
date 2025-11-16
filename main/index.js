@@ -1,4 +1,5 @@
-import { app, BrowserWindow } from 'electron';
+import { app, BrowserWindow, ipcMain } from 'electron';
+import readItem from './readItem.js';
 
 // Keep a global reference of mainwindow so it is not garbage collected.
 let mainWindow;
@@ -7,13 +8,18 @@ let mainWindow;
 function createWindow() {
   // create and set reference
   mainWindow = new BrowserWindow({
-    width: 1000,
-    height: 800,
+    width: 1200,
+    height: 900,
+    minHeight: 400,
+    minWidth: 300,
+    webPreferences: {
+      nodeIntegration: true,
+      contextIsolation: false,
+    },
   });
 
-  mainWindow.loadFile('index.html');
+  mainWindow.loadFile('renderer/index.html');
 
-  // Open dev tools for debugging.
   mainWindow.webContents.openDevTools();
 
   // unset the reference on close
@@ -26,4 +32,8 @@ function createWindow() {
 app.on('ready', () => {
   console.log('App is ready');
   createWindow();
+});
+
+ipcMain.on('new-item', (e, url) => {
+  readItem(url, item => e.sender.send('new-item-success', item));
 });

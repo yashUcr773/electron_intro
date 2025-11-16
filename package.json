@@ -1,8 +1,8 @@
 {
-  "name": "electron_intro",
+  "name": "bookmarker",
   "version": "1.0.0",
-  "description": "Learn about the Electron app.",
-  "main": "index.js",
+  "description": "Learn about the Electron app by creating a bookmarker project",
+  "main": "main/index.js",
   "scripts": {
     "start": "electron .",
     "watch": "nodemon --exec electron ."
