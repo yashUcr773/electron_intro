@@ -70,3 +70,7 @@ ipcRenderer.on('new-item-success', (e, item) => {
   toggleButtons();
   closeModal();
 });
+
+ipcRenderer.on('menu-show-modal', e => {
+  showModal.click();
+});

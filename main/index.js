@@ -1,5 +1,6 @@
 import { app, BrowserWindow, ipcMain } from 'electron';
 import readItem from './readItem.js';
+import appMenu from './menu.js';
 
 // Keep a global reference of mainwindow so it is not garbage collected.
 let mainWindow;
@@ -32,6 +33,7 @@ function createWindow() {
 app.on('ready', () => {
   console.log('App is ready');
   createWindow();
+  appMenu(mainWindow);
 });
 
 ipcMain.on('new-item', (e, url) => {
