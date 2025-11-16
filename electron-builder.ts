@@ -17,6 +17,10 @@ const config: Configuration = {
     artifactName: 'win-installer.${ext}',
     executableName: 'executable-name',
   },
+  publish: {
+    provider: 'github',
+    vPrefixedTagName: true,
+  },
   nsis: {
     allowElevation: true,
     allowToChangeInstallationDirectory: true,
